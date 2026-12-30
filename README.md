@@ -62,3 +62,10 @@ Issues and pull requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md) 
 ## License
 
 MIT — see [LICENSE](LICENSE).
+<p align="center"><a href="https://lsxpl.com"><img src="assets/lspl-social-logo.png" alt="LSPL — Longway Softronix Pvt Ltd" width="320"></a>a></p>p>
+
+## About LSPL / LSXPL
+
+Maintained by LSPL (Longway Softronix Pvt Ltd) under the LSXPL brand. Learn more at [lsxpl.com](https://lsxpl.com).
+
+> Status: early open-source release. PyPI publication is pending trusted-publisher setup; until then, install from source as shown above.
